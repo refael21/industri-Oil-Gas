@@ -1,2 +1,8 @@
 # industri-Oil-Gas
 Seluruh proses dilakukan menggunakan Microsoft Excel dengan memanfaatkan berbagai fungsi analisis seperti XLOOKUP, MAXIFS, IFERROR, VALUE, NUMBERVALUE, dan fungsi statistik lainnya sehingga mampu menghasilkan informasi yang siap digunakan untuk pengambilan keputusan.
+
+Proyek ini bertujuan untuk melakukan proses data cleaning, data exploration, dan data retrieval terhadap dataset Predictive Maintenance pada industri Oil & Gas. Dataset berisi sekitar 10.000 record sensor dan aktivitas operasional peralatan produksi yang digunakan untuk mensimulasikan proses analisis data sebagaimana dilakukan oleh Data Analyst maupun Business Intelligence Analyst.
+
+Melalui proses pengolahan data ini, dataset berhasil diubah dari data mentah menjadi informasi yang lebih terstruktur dan siap dianalisis. Implementasi fungsi-fungsi Excel seperti XLOOKUP, MAXIFS, VALUE, serta teknik penanganan missing value memungkinkan proses pencarian data, validasi, dan analisis statistik dilakukan secara efisien. Hasil akhirnya memberikan insight mengenai kondisi sensor, aktivitas pemeliharaan, penyebab kegagalan, hingga tingkat production loss pada setiap lokasi operasional (pad), sehingga data dapat dimanfaatkan sebagai dasar pendukung pengambilan keputusan dalam skenario predictive maintenance pada industri minyak dan gas.
+
+Dokumentasi ini juga menunjukkan kemampuan dalam melakukan data cleaning, data wrangling, data validation, analisis statistik deskriptif, serta pembuatan business insight menggunakan Microsoft Excel, yang merupakan kompetensi penting bagi seorang Data Analyst, Business Intelligence Analyst, maupun Operation Analyst.
